@@ -1,6 +1,6 @@
-# Hi there, I'm Andrew 👋
+# Hi there, I'm Lev 👋
 
-## Full-Stack Developer | 10+ Years Experience
+## Full-Stack Developer | 6 Years Experience
 
 I'm a passionate full-stack developer specializing in building scalable web applications, AI-powered platforms, and blockchain solutions. With expertise spanning modern JavaScript/TypeScript ecosystems, cloud infrastructure, and emerging technologies, I transform complex business requirements into elegant technical solutions.
 
@@ -8,7 +8,6 @@ I'm a passionate full-stack developer specializing in building scalable web appl
 
 - **AI-Powered Applications**: Building intelligent systems with OpenAI API, PyTorch, and custom ML pipelines
 - **Full-Stack Development**: Crafting responsive, high-performance web apps with React, Next.js, and Node.js
-- **Blockchain & Web3**: Developing decentralized applications with Solidity, Ethereum, and Solana
 - **Cloud Architecture**: Deploying scalable solutions on AWS, Azure, and Kubernetes
 - **Real-time Systems**: Implementing WebSocket-based applications and microservice architectures
 
@@ -55,13 +54,6 @@ I'm a passionate full-stack developer specializing in building scalable web appl
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
 
-#### Blockchain & Web3
-![Solidity](https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white)
-![Ethereum](https://img.shields.io/badge/Ethereum-3C3C3D?style=for-the-badge&logo=ethereum&logoColor=white)
-![Solana](https://img.shields.io/badge/Solana-9945FF?style=for-the-badge&logo=solana&logoColor=white)
-![Web3.js](https://img.shields.io/badge/Web3.js-F16822?style=for-the-badge&logo=web3.js&logoColor=white)
-![IPFS](https://img.shields.io/badge/IPFS-65C2CB?style=for-the-badge&logo=ipfs&logoColor=white)
-
 #### APIs & Integrations
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
 ![Stripe](https://img.shields.io/badge/Stripe-008CDD?style=for-the-badge&logo=stripe&logoColor=white)
@@ -72,38 +64,6 @@ I'm a passionate full-stack developer specializing in building scalable web appl
 ![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
 ![React Testing Library](https://img.shields.io/badge/Testing_Library-E33332?style=for-the-badge&logo=testing-library&logoColor=white)
 ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)
-
----
-
-### 💼 Featured Projects
-
-#### 🏥 Healthcare & Wellness Platform
-AI-powered athlete recovery platform with wearable integration
-- Built OpenAI-powered chat interface for personalized recovery recommendations
-- Developed complex multi-step device configuration flows with React Hook Form
-- Implemented Stripe subscription infrastructure and Bluetooth/WiFi device connectivity
-- **Stack**: React, TypeScript, Node.js, PostgreSQL, Prisma, OpenAI API, Stripe
-
-#### 💹 Cryptocurrency Trading Automation
-Real-time trading bot system for Solana DEX with microservice architecture
-- Developed scalable modular bots with automated risk management
-- Built WebSocket-based real-time data streaming infrastructure
-- Architected GraphQL/REST API backend deployed on Kubernetes
-- **Stack**: React, Next.js, Node.js, Nest.js, MongoDB, PostgreSQL, Python, Solana RPC
-
-#### 🏗️ Construction Planning Platform
-AI-powered 3D building model generation and visualization system
-- Built PyTorch-based generative pipeline for automated BIM model creation
-- Developed Three.js rendering engine for in-browser 3D visualization
-- Implemented Microsoft Dynamics F&O ERP integration
-- **Stack**: React, Next.js, Node.js, Python, PyTorch, Three.js, MongoDB
-
-#### 🔐 Decentralized Identity Management
-Blockchain-native PKI and verifiable credentials platform
-- Developed Solidity smart contracts for decentralized identity registry
-- Built Web3.js frontend with MetaMask integration
-- Implemented DID standards with ENS and IPFS integration
-- **Stack**: React, TypeScript, Node.js, Solidity, Ethereum, Web3.js, IPFS
 
 ---
 
@@ -120,7 +80,3 @@ Blockchain-native PKI and verifiable credentials platform
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_PROFILE)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your.email@example.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://your-portfolio.com)
-
----
-
-⭐️ From [Andrew V.](https://github.com/YOUR_USERNAME)
